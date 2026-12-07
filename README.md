@@ -156,7 +156,6 @@ ecommerce-intelligence-sql/
 │   └── sql_practice_questions.md
 └── docs/
     ├── project_overview.md
-    └── images/dashboard.png
 ```
 
 ## 🚀 Getting Started
