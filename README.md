@@ -142,29 +142,31 @@ Source: `final_report.sql`, Q4.
 ecommerce-intelligence-sql/
 ├── README.md
 ├── sql/
-│   ├── 01_create_database.sql     # database
-│   ├── 02_create_tables.sql       # 7 tables with PK/FK constraints
-│   ├── 03_insert_sample_data.sql  # categories, customers, products, orders, items, payments, reviews
-│   ├── 04_basic_queries.sql       # SELECT, WHERE, LIKE, IN, DISTINCT
-│   ├── 05_aggregations.sql        # COUNT, SUM, AVG, GROUP BY, HAVING, CASE WHEN
-│   ├── 06_joins.sql               # multi-table JOINs
-│   ├── 07_subqueries.sql          # scalar, correlated and IN/NOT IN subqueries
-│   ├── 08_ctes.sql                # single and chained CTEs
-│   ├── 09_window_functions.sql    # RANK, DENSE_RANK, ROW_NUMBER, LAG, LEAD, running totals
-│   └── 10_business_analysis.sql   # business analytics + final report / dashboard
+│   ├── aggregations.sql
+│   ├── business_analytics.sql
+│   ├── create_database.sql   
+│   ├── ctes.sql
+│   ├── data_retrieval.sql       
+│   ├── final_report.sql               
+│   ├── grouping_and_categorize.sql        
+│   ├── joins.sql                
+│   ├── record_insertion.sql   
+│   └── sub_queries.sql
+|   └── windowfn.sql
 ├── exercises/
 │   └── sql_practice_questions.md
 └── docs/
     ├── project_overview.md
+    ├── images
+         └── dashboard.png
 ```
 
 ## 🚀 Getting Started
 
 ```bash
-mysql -u root -p < sql/01_create_database.sql
-mysql -u root -p ecommerce_analytics < sql/02_create_tables.sql
-mysql -u root -p ecommerce_analytics < sql/03_insert_sample_data.sql
-mysql -u root -p ecommerce_analytics < sql/10_business_analysis.sql
+mysql -u root -p < sql/create_database.sql
+mysql -u root -p ecommerce_analytics < sql/record_insertion.sql
+mysql -u root -p ecommerce_analytics < sql/business_analytics.sql
 ```
 
 Requires **MySQL 8.0+** (CTEs, window functions and `WITH RECURSIVE` are used; `03_insert_sample_data.sql` generates orders, items and reviews with recursive CTEs).
